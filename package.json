@@ -1,0 +1,29 @@
+{
+  "name": "coda-pdf-generator-pack",
+  "version": "1.0.0",
+  "description": "A Coda pack that generates PDF documents from table row data using customizable templates",
+  "main": "pack.ts",
+  "scripts": {
+    "build": "coda execute pack.ts",
+    "validate": "coda validate pack.ts",
+    "register": "coda register pack.ts",
+    "watch": "coda execute --watch pack.ts"
+  },
+  "keywords": [
+    "coda",
+    "pack",
+    "pdf",
+    "generator",
+    "document",
+    "template"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@codahq/packs-sdk": "^1.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "typescript": "^5.0.0"
+  }
+}
